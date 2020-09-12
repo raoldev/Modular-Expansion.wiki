@@ -2,7 +2,7 @@
 
 It is available for 1.14.4 and 1.15.2 and can be downloaded [here](https://www.curseforge.com/minecraft/mc-mods/modular-expansion-combat).
 
-***
+## Content
 **Items**
 * [Daggers](https://github.com/raoldev/Modular-Expansion/wiki/Daggers)
 * [Morning Star](https://github.com/raoldev/Modular-Expansion/wiki/Morning-Star)
