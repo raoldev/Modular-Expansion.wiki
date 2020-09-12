@@ -2,7 +2,7 @@ Daggers are weapons added by the [Combat module](https://github.com/raoldev/Modu
 
 They come in all vanilla variations (wood, stone, iron, gold and diamond) and can be considered like faster swords that deal less damage.
 
-##Description
+## Description
 Daggers act like faster swords, except they also deal littler damage and have littler durability. 
 
 They come with three exclusive enchantments. 
