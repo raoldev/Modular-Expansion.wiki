@@ -7,7 +7,7 @@ It is available for 1.14.4 and 1.15.2 and can be downloaded [here](https://www.c
 * [Daggers](https://github.com/raoldev/Modular-Expansion/wiki/Daggers)
 * [Morning Star](https://github.com/raoldev/Modular-Expansion/wiki/Morning-Star)
 * [Quiver](https://github.com/raoldev/Modular-Expansion/wiki/Quiver)
-***
+
 **Enchantments**
 * [Backstab](https://github.com/raoldev/Modular-Expansion/wiki/Backstab)
 * [Impairment](https://github.com/raoldev/Modular-Expansion/wiki/Impairment)
