@@ -1,0 +1,1 @@
+**Lifesteal** is an enchantment for [Daggers](https://github.com/raoldev/Modular-Expansion/wiki/Daggers) added by the [Combat](https://github.com/raoldev/Modular-Expansion/wiki/Combat-Module) module of Modular Expansion. 
