@@ -7,4 +7,4 @@ You can download the modules by checking each module's curseforge page or [here]
 Here is a list of all the modules:
 * [Combat](https://github.com/raoldev/Modular-Expansion/wiki/Combat-Module)
 * [Easy Ores](https://github.com/raoldev/Modular-Expansion/wiki/Easy-Ores-Module)
-* [End](https://github.com/raoldev/Modular-Expansion/wiki/End-Expansion-Module)
+* [End](https://github.com/raoldev/Modular-Expansion/wiki/End-Module)
